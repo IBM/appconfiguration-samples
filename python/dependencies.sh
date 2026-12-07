@@ -8,5 +8,5 @@ apt install software-properties-common
 apt install python3.9
 apt install python3-pip
 pip install --upgrade ibm-appconfiguration-python-sdk
-pip install python-dotenv
-pip install Flask
+pip install --upgrade python-dotenv
+pip install --upgrade Flask

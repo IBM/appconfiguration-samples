@@ -50,7 +50,7 @@ router.get('/', loginAndFeatureCheck, (req, res, next) => {
 
 /* Login code */
 router.post('/', (req, res, next) => {
-    if (req.body.logemail && req.body.logpassword) {
+    if (req.body?.logemail && req.body?.logpassword) {
         req.session.userEmail = req.body.logemail;
         return res.redirect('/');
     } else {
