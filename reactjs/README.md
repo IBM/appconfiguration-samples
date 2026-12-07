@@ -56,10 +56,10 @@ This application directly makes the call to App Configuration server, hence this
 
 ## Run the sample
 - Prerequisites
-    - Node.js(v14 & above) & NPM(v10 & above).
+    - Node.js (v20.19 or v22.12 & above) & NPM(v10 & above).
 - Add all the environment variable values in [`.env`](.env) file
 - Installing Dependencies
-    - Run `npm install` from the root folder to install the app’s dependencies. (please ignore the warnings)
+    - Run `npm install` from the root folder to install the app’s dependencies.
 - Run `npm run start` to start the app
 - Access the running app in a browser at http://localhost:3000
 

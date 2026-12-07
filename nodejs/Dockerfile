@@ -12,7 +12,7 @@
 FROM registry.access.redhat.com/ubi8-minimal:latest
 
 RUN microdnf install yum -y && yum upgrade -y
-RUN curl -fsSL https://rpm.nodesource.com/setup_16.x | bash - \
+RUN curl -fsSL https://rpm.nodesource.com/setup_22.x | bash - \
     && yum install nodejs -y
 
 RUN npm -v

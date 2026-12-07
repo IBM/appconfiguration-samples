@@ -8,11 +8,11 @@ import { withAppConfigProvider } from 'ibm-appconfiguration-react-client-sdk';
 
 (async () => {
   const AppConfiguration = await withAppConfigProvider({
-    region: process.env.REACT_APP_REGION,
-    guid: process.env.REACT_APP_GUID,
-    apikey: process.env.REACT_APP_APIKEY,
-    collectionId: process.env.REACT_APP_COLLECTION_ID,
-    environmentId: process.env.REACT_APP_ENVIRONMENT_ID
+    region: import.meta.env.REACT_APP_REGION,
+    guid: import.meta.env.REACT_APP_GUID,
+    apikey: import.meta.env.REACT_APP_APIKEY,
+    collectionId: import.meta.env.REACT_APP_COLLECTION_ID,
+    environmentId: import.meta.env.REACT_APP_ENVIRONMENT_ID
   })
 
   const root = ReactDOM.createRoot(document.getElementById('root'));

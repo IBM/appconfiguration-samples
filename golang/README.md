@@ -62,7 +62,7 @@ This sample contains a Golang microservice that you can use to learn more about 
 ## Run the sample
 
 - Prerequisites
-    - Golang installed on your machine. Go version 1.16 or newer
+    - Golang installed on your machine. Go version 1.26 or newer
 - Provide all the configuration values in [`.env`](.env) file
 - Run `go build` from the root folder to generate an executable binary for the sample Go application
 - Run `./golang` to start the app
